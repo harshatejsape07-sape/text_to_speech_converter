@@ -1,0 +1,152 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fff7f2;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.app {
+    width: 600px;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 28px;
+    color: #ff6a2c;
+    font-weight: bold;
+}
+
+header p {
+    color: #777;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.top-bar button {
+    border: none;
+    background: none;
+    color: #ff6a2c;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+textarea {
+    width: 100%;
+    height: 140px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    padding: 15px;
+    font-size: 16px;
+}
+
+.counter {
+    text-align: right;
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    margin-bottom: 15px;
+}
+
+.sliders {
+    display: flex;
+    gap: 20px;
+}
+
+.sliders div {
+    flex: 1;
+}
+
+input[type="range"] {
+    width: 100%;
+}
+
+.speak-btn {
+    width: 100%;
+    background: #ff6a2c;
+    border: none;
+    color: white;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.speak-btn:hover {
+    background: #e85c22;
+}
+.divider {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 30px 0;
+}
+
+.play-section {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.play-btn {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: none;
+    background: linear-gradient(135deg, #ff9a6c, #ff6a2c);
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(255,106,44,0.4);
+}
+
+.play-btn:hover {
+    transform: scale(1.05);
+}
+
+.download-section {
+    display: flex;
+    justify-content: center;
+}
+
+.download-btn {
+    border: 2px solid #ff6a2c;
+    background: transparent;
+    color: #ff6a2c;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.download-btn:hover {
+    background: #ff6a2c;
+    color: white;
+}

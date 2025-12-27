@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Text to Speech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <header>
+        <div class="title">
+            🔊 <span>Text to Speech</span>
+        </div>
+        <p>Convert text to natural speech</p>
+    </header>
+
+    <div class="card">
+        <div class="top-bar">
+            <span>Enter your text</span>
+            <div>
+                <button onclick="copyText()">Copy</button>
+                <button onclick="clearText()">Clear</button>
+            </div>
+        </div>
+
+        <textarea id="text" maxlength="5000"
+            placeholder="Type or paste your text here to convert it to speech..."
+            oninput="countChars()"></textarea>
+        <div class="counter">
+            <span id="count">0</span> / 5000
+        </div>
+
+        <label>Voice</label>
+        <select id="voiceSelect"></select>
+
+        <div class="sliders">
+            <div>
+                <label>Speed <span id="speedVal">1.0x</span></label>
+                <input type="range" min="0.5" max="2" step="0.1" value="1" id="speed">
+            </div>
+
+            <div>
+                <label>Pitch <span id="pitchVal">1.0</span></label>
+                <input type="range" min="0" max="2" step="0.1" value="1" id="pitch">
+            </div>
+        </div>
+
+        <hr class="divider">
+
+<div class="play-section">
+    <button class="play-btn" onclick="speakText()">▶</button>
+</div>
+
+<div class="download-section">
+    <button class="download-btn" onclick="downloadInfo()">
+        ⬇ Download MP3
+    </button>
+</div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
